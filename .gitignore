@@ -1,0 +1,15 @@
+# Resultado gerado pelo script (dados pessoais de busca, não devem ir pro repo)
+vagas_encontradas.xlsx
+*.xlsx
+ 
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+ 
+# SO
+.DS_Store
+Thumbs.db
+ 
